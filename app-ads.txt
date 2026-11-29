@@ -1572,3 +1572,4 @@ themediagrid.com, A6CWLO, RESELLER, 35d5010d7789b49d
 mindtos.com, mt45eb5f865ce39e1b, RESELLER
 triplelift.com, 11883, RESELLER, 6c33edb13117fd86
 nativo.com, 2462, RESELLER, 59521ca7cc5e9fee
+openx.com, 671286574, RESELLER, 6a698e2ec38604c6
