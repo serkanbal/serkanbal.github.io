@@ -1576,3 +1576,8 @@ openx.com, 671286574, RESELLER, 6a698e2ec38604c6
 rubiconproject.com, 27052, RESELLER, 0bfd66d529a55807
 pubmatic.com, 163120, RESELLER, 5d62403b186f2ace
 pubmatic.com, 165611, RESELLER, 5d62403b186f2ace
+bigo.sg, ode9zppshu, RESELLER
+rubiconproject.com, 26250, RESELLER
+optimanetwork.com, 320005, RESELLER
+zetaglobal.net, 551, RESELLER
+limpid.tv, 929556, RESELLER
